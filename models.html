@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hikayat Melaka · 3D models</title>
+    <style>:root{--bg:#1b120c;--panel:#2a1a10;--panel2:#352216;--gold:#d4a640;--paper:#f3e6c8;--muted:#b9a27a;--miss:#e0645c;--line:#4a3020}*{box-sizing:border-box}html,body{height:100%}body{background:var(--bg);color:var(--paper);margin:0;font:14px/1.4 Trebuchet MS,system-ui,sans-serif;display:flex;overflow:hidden}aside{background:var(--panel);border-right:2px solid var(--gold);flex-direction:column;flex:none;width:300px;min-height:0;display:flex}.head{border-bottom:1px solid var(--line);padding:10px 12px}h1{color:var(--gold);justify-content:space-between;align-items:baseline;margin:0 0 6px;font:600 18px Georgia,serif;display:flex}h1 a{color:var(--muted);font:12px Trebuchet MS,sans-serif}#q{border:1px solid var(--line);background:var(--bg);width:100%;color:var(--paper);font:inherit;border-radius:8px;padding:7px 10px}#q:focus{outline:2px solid var(--gold)}#chips{flex-wrap:wrap;gap:4px;margin-top:8px;display:flex}.chip{border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;font:inherit;border-radius:999px;padding:2px 9px;font-size:12px}.chip.on{background:var(--gold);border-color:var(--gold);color:#2a1a10}.chip .bad{color:var(--miss)}#list{flex:1;padding:6px;overflow-y:auto}.row{cursor:pointer;border-radius:8px;align-items:center;gap:8px;padding:4px 6px;display:flex}.row:hover{background:var(--panel2)}.row.on{background:var(--panel2);outline:1px solid var(--gold)}.thumb{background:var(--bg);object-fit:cover;border-radius:6px;flex:none;width:52px;height:52px}.row .n{font-weight:600}.row .k{color:var(--muted);font:11px ui-monospace,Consolas,monospace}.row .w{color:var(--miss);font-size:11px}.grp{color:var(--gold);margin:10px 6px 2px;font:600 13px Georgia,serif}main{flex:1;min-width:0;position:relative}#view{position:absolute;inset:0}#view canvas{display:block}.bar{pointer-events:none;flex-wrap:wrap;align-items:center;gap:8px;display:flex;position:absolute;top:10px;left:10px;right:10px}.bar>*{pointer-events:auto}.seg{border:1px solid var(--line);background:#2a1a10eb;border-radius:8px;display:flex;overflow:hidden}.seg span{color:var(--muted);padding:5px 4px 5px 9px;font-size:12px}.seg button{color:var(--paper);cursor:pointer;font:inherit;background:0 0;border:0;padding:5px 9px;font-size:13px}.seg button.on{background:var(--gold);color:#2a1a10}.seg button:hover:not(.on){background:var(--panel2)}#info{border:1px solid var(--line);background:#2a1a10f0;border-radius:10px;max-width:420px;padding:10px 12px;position:absolute;bottom:10px;left:10px}#info .t{font-size:16px;font-weight:700}#info .k{color:var(--muted);font:12px ui-monospace,Consolas,monospace}#info dl{grid-template-columns:auto 1fr;gap:1px 10px;margin:6px 0 0;font-size:13px;display:grid}#info dt{color:var(--muted)}#info dd{margin:0}.warn{color:var(--miss);margin-top:4px;font-size:12px}.warn div:before{content:"⚠ "}.files{flex-wrap:wrap;gap:4px;margin-top:6px;display:flex}.file{background:var(--bg);color:var(--muted);border:1px solid var(--line);cursor:copy;border-radius:5px;padding:1px 6px;font:11px ui-monospace,Consolas,monospace}.file:hover{color:var(--paper);border-color:var(--gold)}.help{color:var(--muted);background:#2a1a10d9;border-radius:6px;padding:4px 8px;font-size:12px;position:absolute;bottom:10px;right:10px}#gallery{background:var(--bg);padding:56px 16px 20px;display:none;position:absolute;inset:0;overflow-y:auto}#gallery.show{display:block}#gallery h2{color:var(--gold);border-bottom:1px solid var(--line);margin:14px 0 8px;padding-bottom:4px;font:600 16px Georgia,serif}.gg{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;display:grid}.gi{background:var(--panel);cursor:pointer;text-align:center;border:1px solid #0000;border-radius:10px;padding:6px}.gi:hover{border-color:var(--gold)}.gi.bad{border-color:#6a2a20}.gi img{aspect-ratio:1;background:var(--panel2);border-radius:6px;width:100%}.gi .n{font-size:13px;font-weight:600}.gi .k{color:var(--muted);font:11px ui-monospace,Consolas,monospace}#toast{background:var(--gold);color:#2a1a10;opacity:0;pointer-events:none;z-index:5;border-radius:8px;padding:6px 14px;font-weight:600;transition:opacity .2s;position:fixed;bottom:16px;left:50%;transform:translate(-50%)}#toast.show{opacity:1}</style>
+    <script type="module" crossorigin src="./assets/models-Dt-fT6Dn.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/en-DjGC3rbA.js">
+    <link rel="modulepreload" crossorigin href="./assets/buildings-BRT3Nt9n.js">
+    <link rel="modulepreload" crossorigin href="./assets/person-Cf5svNxL.js">
+    <link rel="modulepreload" crossorigin href="./assets/people-D18gKDm-.js">
+  </head>
+  <body>
+    <aside>
+      <div class="head">
+        <h1>3D models <a href="assets.html">all assets →</a></h1>
+        <input id="q" type="search" placeholder="Search models…  ( / )" autocomplete="off" />
+        <div id="chips"></div>
+      </div>
+      <div id="list"></div>
+    </aside>
+    <main>
+      <div id="view"></div>
+      <div id="gallery"></div>
+      <div class="bar" id="bar"></div>
+      <div id="info"></div>
+      <div class="help">Drag to turn · right-drag to pan · scroll to zoom · ↑↓ next model · G gallery</div>
+    </main>
+    <div id="toast"></div>
+  </body>
+</html>

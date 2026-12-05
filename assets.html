@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hikayat Melaka · Asset browser</title>
+    <style>:root{--bg:#1b120c;--panel:#2a1a10;--panel2:#352216;--gold:#d4a640;--paper:#f3e6c8;--muted:#b9a27a;--ok:#8fd16f;--miss:#e0645c;--line:#4a3020}*{box-sizing:border-box}body{background:var(--bg);color:var(--paper);margin:0;font:14px/1.45 Trebuchet MS,system-ui,sans-serif}header{background:var(--panel);border-bottom:2px solid var(--gold);z-index:2;padding:10px 16px;position:sticky;top:0}.top{flex-wrap:wrap;align-items:center;gap:12px;display:flex}h1{color:var(--gold);white-space:nowrap;margin:0;font:600 19px Georgia,serif}#q{border:1px solid var(--line);background:var(--bg);min-width:200px;color:var(--paper);font:inherit;border-radius:8px;flex:1;padding:8px 12px}#q:focus{outline:2px solid var(--gold)}label.opt{color:var(--muted);white-space:nowrap;cursor:pointer;-webkit-user-select:none;user-select:none}select{background:var(--bg);color:var(--paper);border:1px solid var(--line);font:inherit;border-radius:6px;padding:6px}#chips{flex-wrap:wrap;gap:6px;margin-top:8px;display:flex}.chip{border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;font:inherit;border-radius:999px;padding:3px 10px;font-size:13px}.chip b{color:var(--paper);font-weight:600}.chip.on{background:var(--gold);border-color:var(--gold);color:#2a1a10}.chip.on b{color:#2a1a10}.chip .bad{color:var(--miss);margin-left:4px}.chip.on .bad{color:#7a1a10}#summary{color:var(--muted);margin-top:6px;font-size:13px}main{padding:4px 16px 60px}h2{color:var(--gold);border-bottom:1px solid var(--line);margin:20px 0 8px;padding-bottom:4px;font:600 16px Georgia,serif}h2 small{color:var(--muted);margin-left:6px;font:13px Trebuchet MS,sans-serif}.grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;display:grid}.item{background:var(--panel);border:1px solid #0000;border-radius:10px;gap:12px;padding:10px 12px;display:flex}.item.problem{border-color:#6a2a20}.pic{background:var(--panel2);border-radius:8px;flex:none;place-items:center;width:64px;height:64px;font-size:38px;display:grid;overflow:hidden}.pic canvas,.pic img{image-rendering:auto;max-width:64px;max-height:64px}.body{flex:1;min-width:0}.title{font-size:15px;font-weight:700}.id{color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-size:12px}.tags{flex-wrap:wrap;gap:4px;margin:3px 0;display:flex}.tag{background:var(--panel2);color:var(--muted);border-radius:999px;padding:1px 7px;font-size:11px}.tag.common{color:#cfc2a8}.tag.uncommon{color:#8fd16f}.tag.rare{color:#6fb6e8}.tag.legendary{color:#e0a040}.tag.unique{color:#d18fe0}dl{grid-template-columns:auto 1fr;gap:1px 8px;margin:4px 0;font-size:13px;display:grid}dt{color:var(--muted)}dd{overflow-wrap:anywhere;margin:0}.txt{border-top:1px dashed var(--line);margin-top:4px;padding-top:4px;font-size:13px}.txt .k{color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-size:11px}.txt .l{color:var(--gold);margin-right:4px;font-size:11px;font-weight:700}.txt .none{color:var(--miss);font-style:italic}.files{flex-wrap:wrap;gap:4px;margin-top:6px;display:flex}.file{background:var(--bg);color:var(--muted);border:1px solid var(--line);cursor:copy;border-radius:5px;padding:1px 6px;font-family:ui-monospace,Consolas,monospace;font-size:11px}.file:hover{color:var(--paper);border-color:var(--gold)}.probs{color:var(--miss);margin-top:4px;font-size:12px}.probs div:before{content:"⚠ "}.ok{color:var(--ok)}button.play{background:var(--panel2);color:var(--paper);border:1px solid var(--line);cursor:pointer;font:inherit;border-radius:6px;margin-right:4px;padding:2px 8px;font-size:12px}button.play:hover{border-color:var(--gold)}mark{color:var(--paper);background:#7a5a10;border-radius:2px}#toast{background:var(--gold);color:#2a1a10;opacity:0;pointer-events:none;border-radius:8px;padding:6px 14px;font-weight:600;transition:opacity .2s;position:fixed;bottom:16px;left:50%;transform:translate(-50%)}#toast.show{opacity:1}.empty{color:var(--muted);text-align:center;padding:30px}</style>
+    <script type="module" crossorigin src="./assets/assets-B5IWo-2u.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/en-DjGC3rbA.js">
+    <link rel="modulepreload" crossorigin href="./assets/voiceFiles-BRPasdDR.js">
+    <link rel="modulepreload" crossorigin href="./assets/buildings-BRT3Nt9n.js">
+    <link rel="modulepreload" crossorigin href="./assets/cardArt-CuXXHfCw.js">
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <h1>Asset browser</h1>
+        <a href="models.html" style="color:var(--muted);font-size:13px;white-space:nowrap">3D models →</a>
+        <input id="q" type="search" placeholder="Search names, ids, text, files…  ( / )" autocomplete="off" />
+        <select id="lang" title="Text to show">
+          <option value="both">EN + BM</option>
+          <option value="en">EN</option>
+          <option value="ms">BM</option>
+        </select>
+        <label class="opt"><input type="checkbox" id="problems" /> Only problems</label>
+      </div>
+      <div id="chips"></div>
+      <div id="summary"></div>
+    </header>
+    <main id="list"></main>
+    <div id="toast"></div>
+  </body>
+</html>
